@@ -1,0 +1,23 @@
+{
+  "name": "tools-activity",
+  "version": "1.0.0",
+  "description": "This is a small PHP project for Tools Activity assignment.  \r It shows:\r - Receiving user name via POST\r - Redirecting to another page\r - Displaying name via GET",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RavishanKR-11/tools-activity-01.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/RavishanKR-11/tools-activity-01/issues"
+  },
+  "homepage": "https://github.com/RavishanKR-11/tools-activity-01#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
